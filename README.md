@@ -8,9 +8,6 @@ Section 14 - directly using Teachable machine  ,
 Section 15 - using python code
 
 
-flutter pub upgrade --major-versions
-flutter pub cache clean 
-flutter pub get
 
 
 
